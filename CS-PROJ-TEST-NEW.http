@@ -1,0 +1,6 @@
+@CS_PROJ_TEST_NEW_HostAddress = http://localhost:5221
+
+GET {{CS_PROJ_TEST_NEW_HostAddress}}/swagger/
+Accept: application/json
+
+###
